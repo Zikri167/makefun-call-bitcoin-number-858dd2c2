@@ -1,6 +1,7 @@
-import { mkdirSync, writeFileSync } from 'node:fs';
+const fs = require("node:fs");
 
-const entry = 'Bitcoin is $39,535 at 00:00 UTC on 8 December 2026, 9% below $43,445 spot: Sunday weekly close below $49,000, so Monday ETF selling extends 3 December $716 million outflow (IBIT $420 million) after November $6 billion exit, breaks $41,949 and $41,500, trips stops below $40,000.';
+const entry =
+  "Bitcoin trades at $38,540 at 00:00 UTC on 8 December 2026 as a weekly close under $49,000 lets Monday ETF outflows repeat the $716 million 3 December pace, breaking $41,500, tripping stops under $40,000, projecting Friday rebound height, $45,358 minus $41,949, below that low.";
 
-mkdirSync('/output', { recursive: true });
-writeFileSync('/output/entry.txt', entry, 'utf8');
+fs.mkdirSync("/output", { recursive: true });
+fs.writeFileSync("/output/entry.txt", entry, "utf8");
