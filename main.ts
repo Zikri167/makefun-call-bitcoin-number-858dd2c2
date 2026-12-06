@@ -1,15 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const spot = 43445;
-const dropPct = 6;
-const target = Math.round(spot * (1 - dropPct / 100));
-
-function group(n: number): string {
-  return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
-}
-
-const text =
-  `Bitcoin $${group(target)} pada 00:00 UTC 8 Desember 2026 karena weekly close di bawah $49,000 menegaskan breakdown $49,000–$50,000 lalu sesi AS Senin memperpanjang outflow 3 Desember $715,6 juta (IBIT $420,4 juta) menembus $41,949 dan $41,500 memicu stop-loss ke ${dropPct}% di bawah spot $${group(spot)}.`;
+const entry =
+  "BTC hits $39,969 at 00:00 UTC 8 Dec 2026 because Sunday weekly close under $49k confirms breakdown, Monday ETF outflows extend November record $6 billion exit and December's $840 million exit, and breaking $41,949 flush low and $41,500 cascades stops past $40k, 8% under $43,445.";
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", text, "utf8");
+writeFileSync("/output/entry.txt", entry, "utf8");
